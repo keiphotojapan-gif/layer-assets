@@ -1,0 +1,517 @@
+{
+  "bell": {
+    "poster": "layer4_3d_bell",
+    "atlas": "layer/motion/bell.webp",
+    "model": "layer/models/bell.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "shell",
+      "hanger",
+      "clapper",
+      "clapper_rod",
+      "lip"
+    ]
+  },
+  "drop": {
+    "poster": "layer4_3d_drop",
+    "atlas": "layer/motion/drop.webp",
+    "model": "layer/models/drop.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "core",
+      "orbit",
+      "lens",
+      "signal"
+    ]
+  },
+  "pick": {
+    "poster": "layer4_3d_pick",
+    "atlas": "layer/motion/pick.webp",
+    "model": "layer/models/pick.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "core",
+      "orbit",
+      "arrow"
+    ]
+  },
+  "chat": {
+    "poster": "layer4_3d_chat",
+    "atlas": "layer/motion/chat.webp",
+    "model": "layer/models/chat.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "bubble",
+      "dot_0",
+      "dot_1",
+      "dot_2"
+    ]
+  },
+  "heart": {
+    "poster": "layer4_3d_heart",
+    "atlas": "layer/motion/heart.webp",
+    "model": "layer/models/heart.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "heart"
+    ]
+  },
+  "star": {
+    "poster": "layer4_3d_star",
+    "atlas": "layer/motion/star.webp",
+    "model": "layer/models/star.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "star"
+    ]
+  },
+  "flame": {
+    "poster": "layer4_3d_flame",
+    "atlas": "layer/motion/flame.webp",
+    "model": "layer/models/flame.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "flame",
+      "inner"
+    ]
+  },
+  "photo": {
+    "poster": "layer4_3d_photo",
+    "atlas": "layer/motion/photo.webp",
+    "model": "layer/models/photo.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "frame",
+      "glass",
+      "landscape",
+      "sun"
+    ]
+  },
+  "video": {
+    "poster": "layer4_3d_video",
+    "atlas": "layer/motion/video.webp",
+    "model": "layer/models/video.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "screen",
+      "play"
+    ]
+  },
+  "file": {
+    "poster": "layer4_3d_file",
+    "atlas": "layer/motion/file.webp",
+    "model": "layer/models/file.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "sheet",
+      "fold",
+      "line_0",
+      "line_1",
+      "line_2"
+    ]
+  },
+  "pdf": {
+    "poster": "layer4_3d_pdf",
+    "atlas": "layer/motion/pdf.webp",
+    "model": "layer/models/pdf.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "document",
+      "badge",
+      "glyph",
+      "stroke"
+    ]
+  },
+  "zip": {
+    "poster": "layer4_3d_zip",
+    "atlas": "layer/motion/zip.webp",
+    "model": "layer/models/zip.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "body",
+      "zip_0",
+      "zip_1",
+      "zip_2",
+      "zip_3",
+      "zip_4",
+      "zip_5",
+      "zip_6",
+      "zip_7",
+      "pull"
+    ]
+  },
+  "package": {
+    "poster": "layer4_3d_package",
+    "atlas": "layer/motion/package.webp",
+    "model": "layer/models/package.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "container",
+      "lid",
+      "seal"
+    ]
+  },
+  "collection": {
+    "poster": "layer4_3d_collection",
+    "atlas": "layer/motion/collection.webp",
+    "model": "layer/models/collection.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "back",
+      "front",
+      "handle"
+    ]
+  },
+  "capsule": {
+    "poster": "layer4_3d_capsule",
+    "atlas": "layer/motion/capsule.webp",
+    "model": "layer/models/capsule.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "cap",
+      "base",
+      "seal",
+      "signal"
+    ]
+  },
+  "music": {
+    "poster": "layer4_3d_music",
+    "atlas": "layer/motion/music.webp",
+    "model": "layer/models/music.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "vinyl",
+      "rim",
+      "groove_0",
+      "groove_1",
+      "groove_2",
+      "groove_3",
+      "label",
+      "hub",
+      "mark"
+    ]
+  },
+  "audio": {
+    "poster": "layer4_3d_audio",
+    "atlas": "layer/motion/audio.webp",
+    "model": "layer/models/audio.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "head",
+      "yoke",
+      "stem",
+      "base",
+      "grille_0",
+      "grille_1",
+      "grille_2"
+    ]
+  },
+  "camera": {
+    "poster": "layer4_3d_camera",
+    "atlas": "layer/motion/camera.webp",
+    "model": "layer/models/camera.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "body",
+      "finder",
+      "lens_base",
+      "lens_rim",
+      "lens",
+      "lamp"
+    ]
+  },
+  "friends": {
+    "poster": "layer4_3d_friends",
+    "atlas": "layer/motion/friends.webp",
+    "model": "layer/models/friends.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "head_a",
+      "body_a",
+      "head_b",
+      "body_b"
+    ]
+  },
+  "profile": {
+    "poster": "layer4_3d_profile",
+    "atlas": "layer/motion/profile.webp",
+    "model": "layer/models/profile.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "head",
+      "body"
+    ]
+  },
+  "map": {
+    "poster": "layer4_3d_map",
+    "atlas": "layer/motion/map.webp",
+    "model": "layer/models/map.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "panel_left",
+      "panel_mid",
+      "panel_right",
+      "pin",
+      "ring"
+    ]
+  },
+  "location": {
+    "poster": "layer4_3d_location",
+    "atlas": "layer/motion/location.webp",
+    "model": "layer/models/location.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "outer",
+      "inner",
+      "center",
+      "axis_0",
+      "axis_1",
+      "axis_2",
+      "axis_3"
+    ]
+  },
+  "lock": {
+    "poster": "layer4_3d_lock",
+    "atlas": "layer/motion/lock.webp",
+    "model": "layer/models/lock.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "body",
+      "shackle",
+      "shackle_left",
+      "shackle_right",
+      "keyhole"
+    ]
+  },
+  "privacy": {
+    "poster": "layer4_3d_privacy",
+    "atlas": "layer/motion/privacy.webp",
+    "model": "layer/models/privacy.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "body",
+      "prism",
+      "visor"
+    ]
+  },
+  "search": {
+    "poster": "layer4_3d_search",
+    "atlas": "layer/motion/search.webp",
+    "model": "layer/models/search.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "lens_ring",
+      "glass",
+      "handle"
+    ]
+  },
+  "link": {
+    "poster": "layer4_3d_link",
+    "atlas": "layer/motion/link.webp",
+    "model": "layer/models/link.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "ring_a",
+      "ring_b"
+    ]
+  },
+  "success": {
+    "poster": "layer4_3d_success",
+    "atlas": "layer/motion/success.webp",
+    "model": "layer/models/success.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "ring",
+      "check_a",
+      "check_b",
+      "joint"
+    ]
+  },
+  "error": {
+    "poster": "layer4_3d_error",
+    "atlas": "layer/motion/error.webp",
+    "model": "layer/models/error.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "ring",
+      "x_a",
+      "x_b"
+    ]
+  },
+  "logo": {
+    "poster": "layer4_3d_logo",
+    "atlas": "layer/motion/logo.webp",
+    "model": "layer/models/logo.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "layer_a",
+      "layer_b",
+      "dot"
+    ]
+  },
+  "mascot": {
+    "poster": "layer4_3d_mascot",
+    "atlas": "layer/motion/mascot.webp",
+    "model": "layer/models/mascot.glb",
+    "frames": 24,
+    "columns": 6,
+    "rows": 4,
+    "cellPx": 144,
+    "durationMs": 960,
+    "animation": "interact_loop",
+    "parts": [
+      "shell",
+      "visor",
+      "orbit",
+      "antenna",
+      "foot_a",
+      "foot_b",
+      "eye"
+    ]
+  }
+}

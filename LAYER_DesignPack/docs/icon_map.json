@@ -1,0 +1,314 @@
+{
+  "Map": [
+    "layer4_map",
+    "layer4_map_active"
+  ],
+  "Drop": [
+    "layer4_drop",
+    "layer4_drop_active"
+  ],
+  "Pick": [
+    "layer4_pick",
+    "layer4_pick_active"
+  ],
+  "Spaces": [
+    "layer4_spaces",
+    "layer4_spaces_active"
+  ],
+  "Friends": [
+    "layer4_friends",
+    "layer4_friends_active"
+  ],
+  "Chat": [
+    "layer4_chat",
+    "layer4_chat_active"
+  ],
+  "Library": [
+    "layer4_library",
+    "layer4_library_active"
+  ],
+  "Search": [
+    "layer4_search",
+    "layer4_search_active"
+  ],
+  "Settings": [
+    "layer4_settings",
+    "layer4_settings_active"
+  ],
+  "Profile": [
+    "layer4_profile",
+    "layer4_profile_active"
+  ],
+  "Notifications": [
+    "layer4_notifications",
+    "layer4_notifications_active"
+  ],
+  "Camera": [
+    "layer4_camera",
+    "layer4_camera_active"
+  ],
+  "Photo": [
+    "layer4_photo",
+    "layer4_photo_active"
+  ],
+  "Video": [
+    "layer4_video",
+    "layer4_video_active"
+  ],
+  "Audio": [
+    "layer4_audio",
+    "layer4_audio_active"
+  ],
+  "File": [
+    "layer4_file",
+    "layer4_file_active"
+  ],
+  "Music": [
+    "layer4_music",
+    "layer4_music_active"
+  ],
+  "Link": [
+    "layer4_link",
+    "layer4_link_active"
+  ],
+  "Capsule": [
+    "layer4_capsule",
+    "layer4_capsule_active"
+  ],
+  "Location": [
+    "layer4_location",
+    "layer4_location_active"
+  ],
+  "Compass": [
+    "layer4_compass",
+    "layer4_compass_active"
+  ],
+  "Radar": [
+    "layer4_radar",
+    "layer4_radar_active"
+  ],
+  "Refresh": [
+    "layer4_refresh",
+    "layer4_refresh_active"
+  ],
+  "Share": [
+    "layer4_share",
+    "layer4_share_active"
+  ],
+  "Copy": [
+    "layer4_copy",
+    "layer4_copy_active"
+  ],
+  "Move": [
+    "layer4_move",
+    "layer4_move_active"
+  ],
+  "Lock": [
+    "layer4_lock",
+    "layer4_lock_active"
+  ],
+  "Unlock": [
+    "layer4_unlock",
+    "layer4_unlock_active"
+  ],
+  "Ghost": [
+    "layer4_ghost",
+    "layer4_ghost_active"
+  ],
+  "Layers": [
+    "layer4_layers",
+    "layer4_layers_active"
+  ],
+  "Filter": [
+    "layer4_filter",
+    "layer4_filter_active"
+  ],
+  "Calendar": [
+    "layer4_calendar",
+    "layer4_calendar_active"
+  ],
+  "Clock": [
+    "layer4_clock",
+    "layer4_clock_active"
+  ],
+  "Close": [
+    "layer4_close",
+    "layer4_close_active"
+  ],
+  "Back": [
+    "layer4_back",
+    "layer4_back_active"
+  ],
+  "Plus": [
+    "layer4_plus",
+    "layer4_plus_active"
+  ],
+  "Minus": [
+    "layer4_minus",
+    "layer4_minus_active"
+  ],
+  "More": [
+    "layer4_more",
+    "layer4_more_active"
+  ],
+  "Download": [
+    "layer4_download",
+    "layer4_download_active"
+  ],
+  "Upload": [
+    "layer4_upload",
+    "layer4_upload_active"
+  ],
+  "Check": [
+    "layer4_check",
+    "layer4_check_active"
+  ],
+  "Warning": [
+    "layer4_warning",
+    "layer4_warning_active"
+  ],
+  "Edit": [
+    "layer4_edit",
+    "layer4_edit_active"
+  ],
+  "Delete": [
+    "layer4_delete",
+    "layer4_delete_active"
+  ],
+  "Report": [
+    "layer4_report",
+    "layer4_report_active"
+  ],
+  "Block": [
+    "layer4_block",
+    "layer4_block_active"
+  ],
+  "Visibility": [
+    "layer4_visibility",
+    "layer4_visibility_active"
+  ],
+  "History": [
+    "layer4_history",
+    "layer4_history_active"
+  ],
+  "Globe": [
+    "layer4_globe",
+    "layer4_globe_active"
+  ],
+  "Send": [
+    "layer4_send",
+    "layer4_send_active"
+  ],
+  "Grid": [
+    "layer4_grid",
+    "layer4_grid_active"
+  ],
+  "List": [
+    "layer4_list",
+    "layer4_list_active"
+  ],
+  "Heart": [
+    "layer4_heart",
+    "layer4_heart_active"
+  ],
+  "Star": [
+    "layer4_star",
+    "layer4_star_active"
+  ],
+  "Flame": [
+    "layer4_flame",
+    "layer4_flame_active"
+  ],
+  "Pdf": [
+    "layer4_pdf",
+    "layer4_pdf_active"
+  ],
+  "Zip": [
+    "layer4_zip",
+    "layer4_zip_active"
+  ],
+  "ChevronRight": [
+    "layer4_chevron_right",
+    "layer4_chevron_right_active"
+  ],
+  "ChevronDown": [
+    "layer4_chevron_down",
+    "layer4_chevron_down_active"
+  ],
+  "Offline": [
+    "layer4_offline",
+    "layer4_offline_active"
+  ],
+  "EyeOff": [
+    "layer4_eye_off",
+    "layer4_eye_off_active"
+  ],
+  "Pin": [
+    "layer4_pin",
+    "layer4_pin_active"
+  ],
+  "Battery": [
+    "layer4_battery",
+    "layer4_battery_active"
+  ],
+  "Speed": [
+    "layer4_speed",
+    "layer4_speed_active"
+  ],
+  "BellOff": [
+    "layer4_bell_off",
+    "layer4_bell_off_active"
+  ],
+  "Volume": [
+    "layer4_volume",
+    "layer4_volume_active"
+  ],
+  "Mute": [
+    "layer4_mute",
+    "layer4_mute_active"
+  ],
+  "Play": [
+    "layer4_play",
+    "layer4_play_active"
+  ],
+  "Pause": [
+    "layer4_pause",
+    "layer4_pause_active"
+  ],
+  "Stop": [
+    "layer4_stop",
+    "layer4_stop_active"
+  ],
+  "Menu": [
+    "layer4_menu",
+    "layer4_menu_active"
+  ],
+  "PersonAdd": [
+    "layer4_person_add",
+    "layer4_person_add_active"
+  ],
+  "Info": [
+    "layer4_info",
+    "layer4_info_active"
+  ],
+  "Help": [
+    "layer4_help",
+    "layer4_help_active"
+  ],
+  "Sort": [
+    "layer4_sort",
+    "layer4_sort_active"
+  ],
+  "Logout": [
+    "layer4_logout",
+    "layer4_logout_active"
+  ],
+  "SettingsSliders": [
+    "layer4_settings_sliders",
+    "layer4_settings_sliders_active"
+  ],
+  "BrandMark": [
+    "layer4_brand_mark",
+    "layer4_brand_mark_active"
+  ]
+}
