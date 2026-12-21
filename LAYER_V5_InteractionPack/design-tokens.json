@@ -1,0 +1,81 @@
+{
+  "version": 5,
+  "units": "dp except sp/ms",
+  "palette": {
+    "darkBackground": "#101218",
+    "darkSurface": "#191D27",
+    "darkText": "#F7F8FF",
+    "darkSecondary": "#B5BED1",
+    "darkAccent": "#9CB2FF",
+    "lightAccent": "#2859FF"
+  },
+  "sizes": {
+    "navBar": [
+      76,
+      84
+    ],
+    "navGlyph": [
+      30,
+      34
+    ],
+    "dropVisible": [
+      44,
+      50
+    ],
+    "bellVisible": [
+      36,
+      40
+    ],
+    "mapObjectVisible": [
+      40,
+      56
+    ],
+    "friendAvatar": [
+      52,
+      64
+    ],
+    "stickerVisible": [
+      64,
+      80
+    ],
+    "detailHeroVisible": [
+      136,
+      168
+    ],
+    "touchMin": 48,
+    "bodySp": [
+      14,
+      17
+    ],
+    "titleSp": [
+      28,
+      34
+    ],
+    "navSp": [
+      12,
+      13
+    ]
+  },
+  "motion": {
+    "pressScale": 0.9,
+    "selectedScale": 1.1,
+    "damping": 0.72,
+    "stiffness": 500,
+    "sheetDamping": 0.83,
+    "sheetStiffness": 300,
+    "routeMs": [
+      160,
+      260
+    ],
+    "maxParticles": 80,
+    "visualMultiplier": 4,
+    "maxCount": 20,
+    "batchMs": 150,
+    "clientTapsPerSecond": 10,
+    "serverTapsPerRecipientPerMinute": 60
+  },
+  "labels": {
+    "mode": "build-time, native fallback",
+    "useArtworkFor": "fixed Japanese decorative labels only"
+  }
+}
