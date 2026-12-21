@@ -1,0 +1,4 @@
+# LAYER V6 Implementation Pack
+2026-12-21 / Target: uploaded layer (4).zip.
+Read AI_STUDIO_PROMPT_JA.md first. Execute apply_v6.py against the original extracted project and build_labels.py with a licensed Japanese font. This is a real source integration pack, not a precompiled or verified APK. Original PNG/WebP/GLB and Firebase/signing configuration remain in the local export. No private data in this public repo. Remaining shared-element, dense-map selector, full UI inspection and Android compatibility validation are explicit acceptance gates, not completed claims.
+Files: apply_v6.py (guarded integration), kotlin/Layer5Motion.kt (restore missing module), kotlin/Layer6Chrome.kt (floating controls, vector logo, labels, pin layout), drawable/layer6_brand.xml, labels/labels.json, build_labels.py, diagnose_apk.py, AI_STUDIO_PROMPT_JA.md.
