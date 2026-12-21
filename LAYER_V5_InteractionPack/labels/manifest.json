@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "format": "svg-text-source",
+  "notes": "Convert to outlines using a licensed installed Japanese font before Android packaging. Native Text fallback is mandatory. Do not fetch at runtime.",
+  "labels": [
+    {
+      "key": "map",
+      "ja": "マップ",
+      "source": "map.svg",
+      "androidResource": "layer5_label_map"
+    },
+    {
+      "key": "friends",
+      "ja": "友達",
+      "source": "friends.svg",
+      "androidResource": "layer5_label_friends"
+    },
+    {
+      "key": "drop",
+      "ja": "置く",
+      "source": "drop.svg",
+      "androidResource": "layer5_label_drop"
+    },
+    {
+      "key": "chat",
+      "ja": "トーク",
+      "source": "chat.svg",
+      "androidResource": "layer5_label_chat"
+    },
+    {
+      "key": "library",
+      "ja": "コレクション",
+      "source": "library.svg",
+      "androidResource": "layer5_label_library"
+    },
+    {
+      "key": "notifications",
+      "ja": "通知",
+      "source": "notifications.svg",
+      "androidResource": "layer5_label_notifications"
+    },
+    {
+      "key": "settings",
+      "ja": "設定",
+      "source": "settings.svg",
+      "androidResource": "layer5_label_settings"
+    },
+    {
+      "key": "profile",
+      "ja": "プロフィール",
+      "source": "profile.svg",
+      "androidResource": "layer5_label_profile"
+    },
+    {
+      "key": "pick",
+      "ja": "受け取る",
+      "source": "pick.svg",
+      "androidResource": "layer5_label_pick"
+    }
+  ]
+}
